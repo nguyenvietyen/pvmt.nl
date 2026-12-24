@@ -41,19 +41,15 @@ Hierna volgt een algemeen lichamelijk onderzoek, waarbij de therapeut onder meer
 
 Het onderzoek wordt aangevuld met testen voor natuurlijke voorkeursbewegingen (bijvoorbeeld hoe u een schep vasthoudt, uw handen vouwt of in kleermakerszit gaat zitten) en pijnloze metingen van de links-rechtsverschillen in uw lichaam. Zo worden uw individuele bouw en bewegingsfunctie vastgesteld. Aan de hand van gestandaardiseerde bewegingsschema's (traditioneel vastgelegd in zogenoemde schemaboeken) bepaalt de therapeut hoe uw gewrichtsketens bij voorkeur bewegen. Bij een vervolgbehandeling herhaalt de therapeut de relevante bewegingstesten en controlemetingen om veranderingen te volgen.
 
-<div class="embed-container">
-    <iframe src="https://www.youtube-nocookie.com/embed/b3DA9MtMQGs"
-        title="Uitlegvideo over voorkeursmetingen binnen Manuele Therapie E.S.®"
-        loading="lazy"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen></iframe>
+<div class="notice-box">
+    <p><strong>Uitlegvideo over voorkeursmetingen binnen Manuele Therapie E.S.®</strong></p>
+    <ul>
+        <li>Laat zien hoe alledaagse voorkeursbewegingen (zoals handen vouwen en beenpositie) worden getest.</li>
+        <li>Legt uit hoe natuurlijke links-rechtsverschillen het persoonlijke bewegingspatroon bepalen.</li>
+        <li>Toont hoe deze uitkomsten richting geven aan de zachte gewrichtsmobilisatie.</li>
+    </ul>
+    <p><a href="https://www.youtube.com/watch?v=b3DA9MtMQGs" class="btn-secondary" rel="noopener">Bekijk uitlegvideo op YouTube (externe site)</a></p>
 </div>
-
-**Uitlegvideo over voorkeursmetingen binnen Manuele Therapie E.S.®**
-* Laat zien hoe alledaagse voorkeursbewegingen (zoals handen vouwen en beenpositie) worden getest.
-* Legt uit hoe natuurlijke links-rechtsverschillen het persoonlijke bewegingspatroon bepalen.
-* Toont hoe deze uitkomsten richting geven aan de zachte gewrichtsmobilisatie.
 
 ## 3. Behandeling
 

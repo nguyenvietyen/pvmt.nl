@@ -34,6 +34,7 @@ In Nederland wordt de term "manuele therapie" voor twee verschillende richtingen
 | **Benadering** | Totaalbehandeling van alle gewrichtsketens op basis van individueel bewegingspatroon | Vaak gericht op de lokale klachtenregio en spier-/gewrichtsketen |
 | **Beroepsvereniging** | Vereniging van Manueel Therapeuten (VMT) | Nederlandse Vereniging voor Manuele Therapie (NVMT / KNGF) |
 | **Vergoeding zorgverzekeraar** | Meestal onder **alternatieve geneeswijzen** (aanvullende verzekering) | Meestal onder **fysiotherapie** (aanvullende verzekering) |
+{: .comparison-table}
 
 Lees op de pagina [Zorgvergoedingen 2027](/vergoedingen.html) welke aanvullende pakketten Manuele Therapie E.S.® vergoeden, of zoek direct een [gecertificeerde VMT-therapeut](/therapeuten.html).
 

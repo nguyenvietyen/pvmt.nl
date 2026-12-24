@@ -37,7 +37,7 @@ last_modified_at: "2026-12-24"
 
 <div class="vergoedingen-controls">
     <input type="search" id="vergoeding-search"
-        placeholder="Zoek op verzekeraar of pakket (bijv. CZ, Zilveren Kruis, DSW)..."
+        placeholder="Zoek verzekeraar of pakket (bijv. CZ, DSW)..."
         aria-label="Zoek op verzekeraar of pakket">
     <label>
         <input type="checkbox" id="vergoeding-only-paid">

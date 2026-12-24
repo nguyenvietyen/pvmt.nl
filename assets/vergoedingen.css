@@ -116,6 +116,7 @@
     }
 
     .prose table.vergoedingen-table,
+    .prose table.vergoedingen-table caption,
     .prose table.vergoedingen-table tbody,
     .prose table.vergoedingen-table tbody tr,
     .prose table.vergoedingen-table tbody td {
