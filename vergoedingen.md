@@ -134,7 +134,7 @@ title: Zorgvergoedingen
 
 # Zorgvergoedingen 2027
 
-De onderstaande lijst geeft een overzicht van Nederlandse zorgverzekeraars en de door haar aangegeven vergoedingen voor de behandelingen volgens de methode Manuele Therapie E.S.® in 2027. Deze lijst is met uiterste zorg samengesteld. Desondanks kunnen er geen rechten aan ontleend worden en zijn wijzigingen voorbehouden.
+De onderstaande lijst geeft een overzicht van Nederlandse zorgverzekeraars en de door hen aangegeven vergoedingen voor de behandelingen volgens de methode Manuele Therapie E.S.® in 2027. Deze lijst is met uiterste zorg samengesteld. Desondanks kunnen er geen rechten aan ontleend worden en zijn wijzigingen voorbehouden.
 
 Wij adviseren dat je, alvorens je een behandeling ondergaat, eerst contact met jouw verzekeraar opneemt om navraag te doen naar jouw specifieke situatie. Het is mogelijk dat jouw aanvullende verzekeringspolis hieronder niet is vermeld.
 
@@ -181,8 +181,8 @@ Wij adviseren dat je, alvorens je een behandeling ondergaat, eerst contact met j
 | ASR Aanvullend | Extra | € 45 | Lid zijn van VMT | Max. € 250 p/j |
 | ASR Aanvullend | Uitgebreid | € 45 | Lid zijn van VMT | Max. € 500 p/j |
 | ASR Aanvullend | Optimaal | € 45 | Lid zijn van VMT | Max. € 1.000 p/j |
-| AZVZ | AV-AZVZ-comfort | € 0 | VMT niet erkend | Geen vergoeding voor MT E.S. |
-| AZVZ | AV-AZVZ-comfort extra | € 0 | VMT niet erkend | Geen vergoeding voor MT E.S. |
+| AZVZ | AV-AZVZ-comfort | € 0 | | Geen vergoeding voor MT E.S. |
+| AZVZ | AV-AZVZ-comfort extra | € 0 | | Geen vergoeding voor MT E.S. |
 | CZ | Start | € 0 | n.v.t. | n.v.t. |
 | CZ | Jongeren | € 30 | nee | Max. € 200 p/j |
 | CZ | Gezinnen | € 40 | nee | Max. € 350 p/j |
@@ -368,14 +368,14 @@ Wij adviseren dat je, alvorens je een behandeling ondergaat, eerst contact met j
 | Zilveren Kruis Achmea | Aanvullend 2 sterren | € 40 | VMT E.S. lid en persoonlijk geldige AGB-code | Tot € 250 p/j onder alternatieve geneeswijzen |
 | Zilveren Kruis Achmea | Aanvullend 3 sterren | € 40 | VMT E.S. lid en persoonlijk geldige AGB-code | Tot € 450 p/j onder alternatieve geneeswijzen |
 | Zilveren Kruis Achmea | Aanvullend 4 sterren | € 40 | VMT E.S. lid en persoonlijk geldige AGB-code | Tot € 650 p/j onder alternatieve geneeswijzen |
-| Zorg & Zekerheid | AV Basis | € 0 | VMT niet erkend | Geen vergoeding voor MT E.S. |
-| Zorg & Zekerheid | AV Sure | € 0 | VMT niet erkend | Geen vergoeding voor MT E.S. |
-| Zorg & Zekerheid | AV Standaard | € 0 | VMT niet erkend | Geen vergoeding voor MT E.S. |
-| Zorg & Zekerheid | AV GeZZin Compact | € 0 | VMT niet erkend | Geen vergoeding voor MT E.S. |
-| Zorg & Zekerheid | AV GeZZin | € 0 | VMT niet erkend | Geen vergoeding voor MT E.S. |
-| Zorg & Zekerheid | AV Top | € 0 | VMT niet erkend | Geen vergoeding voor MT E.S. |
-| Zorg & Zekerheid | AV Plus | € 0 | VMT niet erkend | Geen vergoeding voor MT E.S. |
-| Zorg & Zekerheid | AV Totaal | € 0 | VMT niet erkend | Geen vergoeding voor MT E.S. |
+| Zorg & Zekerheid | AV Basis | € 0 | | Geen vergoeding voor MT E.S. |
+| Zorg & Zekerheid | AV Sure | € 0 | | Geen vergoeding voor MT E.S. |
+| Zorg & Zekerheid | AV Standaard | € 0 | | Geen vergoeding voor MT E.S. |
+| Zorg & Zekerheid | AV GeZZin Compact | € 0 | | Geen vergoeding voor MT E.S. |
+| Zorg & Zekerheid | AV GeZZin | € 0 | | Geen vergoeding voor MT E.S. |
+| Zorg & Zekerheid | AV Top | € 0 | | Geen vergoeding voor MT E.S. |
+| Zorg & Zekerheid | AV Plus | € 0 | | Geen vergoeding voor MT E.S. |
+| Zorg & Zekerheid | AV Totaal | € 0 | | Geen vergoeding voor MT E.S. |
 | Zorgzaam (Univé) | Ster 1 | € 25 | nee, aangewezen zorgaanbieder | Max. € 100 p/j onder alternatieve geneeswijzen |
 | Zorgzaam (Univé) | Ster 2 | € 25 | nee, aangewezen zorgaanbieder | Max. € 300 p/j onder alternatieve geneeswijzen |
 | Zorgzaam (Univé) | Ster 3 | € 25 | nee, aangewezen zorgaanbieder | Max. € 500 p/j onder alternatieve geneeswijzen |
@@ -388,9 +388,12 @@ Wij adviseren dat je, alvorens je een behandeling ondergaat, eerst contact met j
     var paidCheckbox = document.getElementById('vergoeding-only-paid');
     var countEl = document.getElementById('vergoeding-count');
     var rows = Array.prototype.slice.call(document.querySelectorAll('table tbody tr'));
-    function isPaid(cellText) {
-        var match = cellText.replace(/\s+/g, '').match(/€(\d+)/);
-        return match ? parseInt(match[1], 10) > 0 : false;
+    function isPaidOrPointer(row) {
+        var amountCell = row.cells[2] ? row.cells[2].textContent : '';
+        var match = amountCell.replace(/\s+/g, '').match(/€(\d+)/);
+        if (match) return parseInt(match[1], 10) > 0;
+        var rowText = row.textContent.toLowerCase();
+        return rowText.indexOf('zie cz') !== -1 || rowText.indexOf('zie onvz') !== -1 || rowText.indexOf('als menzis') !== -1 || rowText.indexOf('fuseert met menzis') !== -1;
     }
     function filterTable() {
         var query = (searchInput.value || '').trim().toLowerCase();
@@ -398,9 +401,8 @@ Wij adviseren dat je, alvorens je een behandeling ondergaat, eerst contact met j
         var visible = 0;
         rows.forEach(function (row) {
             var text = row.textContent.toLowerCase();
-            var amountCell = row.cells[2] ? row.cells[2].textContent : '';
             var matchesQuery = !query || text.indexOf(query) !== -1;
-            var matchesPaid = !onlyPaid || isPaid(amountCell);
+            var matchesPaid = !onlyPaid || isPaidOrPointer(row);
             var show = matchesQuery && matchesPaid;
             row.style.display = show ? '' : 'none';
             if (show) visible++;
