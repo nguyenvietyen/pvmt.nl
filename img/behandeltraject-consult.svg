@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img">
+  <rect width="600" height="400" fill="#fdf2f8"/>
+  <line x1="115" y1="175" x2="485" y2="175" stroke="#f9a8d4" stroke-width="8" stroke-linecap="round"/>
+  <g font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+    <circle cx="115" cy="175" r="36" fill="#be185d"/>
+    <text x="115" y="184" font-size="26" font-weight="700" fill="#ffffff">1</text>
+    <text x="115" y="242" font-size="18" font-weight="700" fill="#1f2937">Intake</text>
+    <circle cx="238" cy="175" r="36" fill="#be185d"/>
+    <text x="238" y="184" font-size="26" font-weight="700" fill="#ffffff">2</text>
+    <text x="238" y="242" font-size="18" font-weight="700" fill="#1f2937">Onderzoek</text>
+    <circle cx="362" cy="175" r="36" fill="#be185d"/>
+    <text x="362" y="184" font-size="26" font-weight="700" fill="#ffffff">3</text>
+    <text x="362" y="242" font-size="18" font-weight="700" fill="#1f2937">Behandeling</text>
+    <circle cx="485" cy="175" r="36" fill="#be185d"/>
+    <text x="485" y="184" font-size="26" font-weight="700" fill="#ffffff">4</text>
+    <text x="485" y="242" font-size="18" font-weight="700" fill="#1f2937">Evaluatie</text>
+  </g>
+  <rect x="170" y="295" width="260" height="44" rx="22" fill="#ffffff" stroke="#be185d" stroke-width="3"/>
+  <text x="300" y="324" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#831843">45–90 min · gem. 3 à 4 consulten</text>
+</svg>

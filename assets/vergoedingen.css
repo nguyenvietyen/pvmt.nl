@@ -1,0 +1,175 @@
+/* Widen container for 5-column reimbursement table while keeping prose readable */
+.prose {
+    max-width: 1100px;
+    width: 100%;
+}
+
+.vergoedingen-prose {
+    max-width: 65ch;
+}
+
+.vergoedingen-meta {
+    color: var(--pvmt-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}
+
+/* Filter bar */
+.vergoedingen-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin: 20px 0 16px 0;
+}
+
+.vergoedingen-controls input[type="search"] {
+    flex: 1 1 260px;
+    padding: 8px 12px;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.vergoedingen-controls label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: #1f2937;
+    cursor: pointer;
+    user-select: none;
+}
+
+.vergoedingen-count {
+    font-size: 14px;
+    color: var(--pvmt-muted);
+    margin-left: auto;
+}
+
+/* Desktop table styles */
+.prose table.vergoedingen-table {
+    border-collapse: collapse;
+    text-align: left;
+    width: 100%;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+.prose table.vergoedingen-table caption {
+    text-align: left;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+}
+
+.prose table.vergoedingen-table thead th {
+    background: #f9fafb;
+    border-bottom: 2px solid #d1d5db;
+    padding: 10px 14px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.prose table.vergoedingen-table tbody tr {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.prose table.vergoedingen-table tbody tr:nth-child(even) {
+    background: #fcfcfd;
+}
+
+.prose table.vergoedingen-table tbody tr:hover {
+    background: #fdf2f8;
+}
+
+.prose table.vergoedingen-table tbody td {
+    padding: 10px 14px;
+    vertical-align: top;
+}
+
+.status-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: #f3f4f6;
+    color: #374151;
+    margin-left: 4px;
+}
+
+/* Responsive stacked cards on mobile (keeps thead accessible to screen readers) */
+@media (max-width: 800px) {
+    .prose table.vergoedingen-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    .prose table.vergoedingen-table,
+    .prose table.vergoedingen-table tbody,
+    .prose table.vergoedingen-table tbody tr,
+    .prose table.vergoedingen-table tbody td {
+        display: block;
+        width: 100%;
+    }
+
+    .prose table.vergoedingen-table tbody tr {
+        border: 1px solid #d1d5db;
+        border-radius: 6px;
+        margin-bottom: 16px;
+        overflow: hidden;
+        background: #ffffff;
+    }
+
+    .prose table.vergoedingen-table tbody tr:nth-child(even) {
+        background: #ffffff;
+    }
+
+    .prose table.vergoedingen-table tbody td,
+    .prose table.vergoedingen-table tbody td:first-child,
+    .prose table.vergoedingen-table tbody td:last-child {
+        border: 0;
+        border-bottom: 1px solid #e5e7eb;
+        padding: 28px 12px 10px 12px;
+        position: relative;
+        min-height: 44px;
+    }
+
+    .prose table.vergoedingen-table tbody td:last-child {
+        border-bottom: 0;
+    }
+
+    .prose table.vergoedingen-table tbody td::before {
+        background: #f3f4f6;
+        color: #374151;
+        display: block;
+        font-size: 11px;
+        font-weight: 600;
+        left: 0;
+        padding: 4px 12px;
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+
+    .prose table.vergoedingen-table.vergoedingen-active tbody td:nth-child(1)::before { content: "Verzekeraar / label"; }
+    .prose table.vergoedingen-table.vergoedingen-active tbody td:nth-child(2)::before { content: "Pakket"; }
+    .prose table.vergoedingen-table.vergoedingen-active tbody td:nth-child(3)::before { content: "Vergoeding 2027 per behandeling (€)"; }
+    .prose table.vergoedingen-table.vergoedingen-active tbody td:nth-child(4)::before { content: "Voorwaarden aan behandelaar"; }
+    .prose table.vergoedingen-table.vergoedingen-active tbody td:nth-child(5)::before { content: "Jaarmaximum en bijzonderheden"; }
+
+    .prose table.vergoedingen-table.vergoedingen-archived tbody td:nth-child(1)::before { content: "Verzekeraar / label"; }
+    .prose table.vergoedingen-table.vergoedingen-archived tbody td:nth-child(2)::before { content: "Pakket"; }
+    .prose table.vergoedingen-table.vergoedingen-archived tbody td:nth-child(3)::before { content: "Status"; }
+    .prose table.vergoedingen-table.vergoedingen-archived tbody td:nth-child(4)::before { content: "Toelichting"; }
+}

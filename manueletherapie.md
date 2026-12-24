@@ -1,47 +1,98 @@
 ---
 layout: page
-title: Over Manuele Therapie E.S.
+title: Over Manuele Therapie E.S.®
+seo_title: Manuele Therapie E.S.® (Eggshell-methode)
+description: Wat is Manuele Therapie E.S.®? Lees over de zachte eggshell-methode zonder kraken, het verschil met reguliere manuele therapie en behandelindicaties.
+schema_type: MedicalWebPage
+last_modified_at: "2026-12-24"
 ---
-# Over Manuele Therapie E.S.
+# Over Manuele Therapie E.S.®
 
-Manuele Therapie E.S.® is een behandelwijze die zich richt op de behandeling van klachten van het bewegingsapparaat, of klachten die daarvan zijn afgeleid. Deze behandelwijze houdt rekening met individuele verschillen en asymmetriën. 
+## Wat is Manuele Therapie E.S.®?
 
-Manuele therapeuten E.S.® trachten uitsluitend door gebruik van handgrepen (i.e. manueel) een optimale bewegingsfunctie te realiseren en te handhaven. Hierbij wordt zeer subtiel en meestal pijnloos gewrichten in het lichaam bewogen. De methode wordt ook wel de eggshell (E.S.®) methode genoemd. De kracht die bij de behandeling wordt gebruikt is zo gering, dat een eierschaal nog niet zou breken. Er wordt dus niet gekraakt. 
+Manuele Therapie E.S.® — ook bekend als de **eggshell-methode**, de **methode Van der Bijl** of de **Utrechtse School** — is een behandelwijze die zich richt op klachten van het bewegingsapparaat (gewrichten, spieren en zenuwen) en klachten die daarvan zijn afgeleid, zoals bepaalde vormen van hoofdpijn of uitstralende pijn. De methode houdt rekening met uw individuele bouw en natuurlijke asymmetrieën.
 
-![](img/foto_huug2.jpg)
-Invloed van de behandeltechniek op de verplaatsing van botstukken in een schoudergewricht. De vingers zijn van de behandelaar. 
-Bron: Hans Vuurmans, Nederhorst den Berg.
+## Eggshell-principe: behandelen zonder kraken
 
-Daarnaast onderscheidt Manuele Therapie E.S.® zich van andere (vertebrale) therapievormen met haar totaalbehandeling. 
+Manueel therapeuten E.S.® streven ernaar om uitsluitend met handgrepen (dat wil zeggen: met de handen) een optimale bewegingsfunctie te realiseren en te behouden. Hierbij worden gewrichten in het lichaam zeer subtiel en meestal pijnloos bewogen. De gebruikte handdruk is zo licht dat een eierschaal (*eggshell*) niet zou breken. Er wordt dus **niet gekraakt**.
 
-Ieder mens is herkenbaar aan zijn eigen bouw, zijn eigen houding en zijn eigen manier van bewegen en heeft zodoende zijn individuele bewegingspatroon. Bewegen vindt plaats in de gewrichten. Centraal in de manuele therapie staat het verbeteren van de gewrichtsbewe­gingen in het hele lichaam. De uitvoering van bewegingen is afhankelijk van de vorm van de gewrichten. Vorm en functie zijn aan elkaar gekoppeld: mede door het bewegen wordt de vorm bepaald die onze gewrichten krijgen en door de ontstane vorm hebben we voorkeursbe­wegingen. 
+<figure>
+    <img src="/img/foto_huug2.jpg" width="300" height="416" loading="lazy"
+        alt="Twee röntgenfoto's van een schoudergewricht boven elkaar met gele pijlen en het label 'vingers van behandelaar' die de subtiele gewrichtsbeweging tijdens lichte handdruk tonen">
+    <figcaption>
+        Voorbeeld van twee röntgenfoto's van een schoudergewricht (boven: uitgangspositie; onder: tijdens lichte handdruk van de behandelaar). De gele pijlen tonen de tijdelijke beweging van de botten in het gewricht tijdens de zachte mobilisatie. Bron: Hans Vuurmans, Nederhorst den Berg.
+    </figcaption>
+</figure>
 
-Bij klachten in het bewegingsapparaat reageert een gewricht niet meer adequaat op een gevraagde functie, waardoor het individuele bewegingspatroon verstoord raakt. De manuele therapie richt zich op het herstellen van de verstoorde relatie tussen vorm en functie. Het bewegingsapparaat, waartoe alle gewrichten van het menselijk lichaam behoren met hun bijbehorende spieren en zenuwen, is een eenheid en functioneert ook als zodanig. Binnen deze functionele eenheid kunnen één of meer functiestoornissen op verschillende locaties aanwezig zijn. Om deze reden worden tijdens een behandeling alle bewegingsketens, dus het lichaam in zijn totaliteit, behandeld.
+## Verschil met reguliere manuele therapie (NVMT)
 
-![](img/foto_huug3.jpg)
-Een hernia op de foto links. Op de rechter foto dezelfde wervelkolom een jaar later. De hernia is zonder operatie verdwenen.
-Bron: Hans Vuurmans, Nederhorst den Berg.
+In Nederland wordt de term "manuele therapie" voor twee verschillende richtingen gebruikt. Dit verschil is belangrijk voor uw verwachtingen én voor uw zorgverzekering:
 
-Een aantal voorbeeld indicaties die door een manueel therapeut kunnen worden behandeld:
+| Kenmerk | Manuele Therapie E.S.® (VMT) | Reguliere manuele therapie (NVMT) |
+|---|---|---|
+| **Techniek** | Zeer zachte handgrepen (*eggshell*), nooit kraken | Mobilisaties en soms snelle manipulaties ("kraken") |
+| **Benadering** | Totaalbehandeling van alle gewrichtsketens op basis van individueel bewegingspatroon | Vaak gericht op de lokale klachtenregio en spier-/gewrichtsketen |
+| **Beroepsvereniging** | Vereniging van Manueel Therapeuten (VMT) | Nederlandse Vereniging voor Manuele Therapie (NVMT / KNGF) |
+| **Vergoeding zorgverzekeraar** | Meestal onder **alternatieve geneeswijzen** (aanvullende verzekering) | Meestal onder **fysiotherapie** (aanvullende verzekering) |
+
+Lees op de pagina [Zorgvergoedingen 2027](/vergoedingen.html) welke aanvullende pakketten Manuele Therapie E.S.® vergoeden, of zoek direct een [gecertificeerde VMT-therapeut](/therapeuten.html).
+
+## Totaalbehandeling van het bewegingsapparaat
+
+Manuele Therapie E.S.® onderscheidt zich van veel andere behandelvormen voor de wervelkolom door de totaalbehandeling. Ieder mens heeft een eigen bouw, een eigen houding en een eigen individueel bewegingspatroon. Tijdens de groei en ontwikkeling hangen de vorm van gewrichten en de manier waarop wij bewegen nauw met elkaar samen, waardoor ieder mens eigen voorkeursbewegingen ontwikkelt.
+
+Bij klachten in het bewegingsapparaat beweegt een gewricht soms niet meer soepel genoeg mee, waardoor het individuele bewegingspatroon verstoord raakt. Omdat alle gewrichten, spieren en zenuwen in het lichaam als één functionele eenheid samenwerken, kunnen verstoringen op meerdere plekken tegelijk meespelen. Daarom behandelt de manueel therapeut E.S.® tijdens een sessie de gewrichtsketens in het hele lichaam.
+
+## Voorbeeld uit beeldvormend onderzoek
+
+<figure>
+    <img src="/img/foto_huug3.jpg" width="374" height="392" loading="lazy"
+        alt="Twee MRI-scans van dezelfde lendenwervelkolom van 29 mei 1997 (links) en 22 april 1998 (rechts) met gele pijlen bij de uitstulpende tussenwervelschijf">
+    <figcaption>
+        Casusvoorbeeld van twee MRI-scans van dezelfde onderrug met bijna een jaar ertussen (links: 29-05-1997, met gele pijl bij een uitstulpende tussenwervelschijf/hernia; rechts: 22-04-1998, zonder operatie kleiner/verdwenen). <em>Let op: dit is een individueel casusbeeld en geen wetenschappelijk bewijs dat manuele therapie de hernia heeft doen verdwijnen; een rughernia kan ook spontaan herstellen.</em> Bron: Hans Vuurmans, Nederhorst den Berg.
+    </figcaption>
+</figure>
+
+## Welke klachten kunnen worden behandeld?
+
+Een aantal voorbeeldindicaties waarmee patiënten bij een manueel therapeut E.S.® komen:
 
 * rug- en nekpijn
-* ischias
-* hernia
+* ischias (uitstralende zenuwpijn vanuit de onderrug naar bil of been)
+* klachten rond een hernia
 * bekkenpijn
-* gevolgen van arthrosis
-* gewrichtspijn, zoals schouderpijn, tennisarm, knieklachten
-* stralingspijn vanuit de nek naar de arm
-* stralingspijn vanuit de rug naar het been
+* bewegingsklachten bij artrose
+* gewrichtspijn, zoals schouderpijn, tennisarm of knieklachten
+* uitstralende pijn vanuit de nek naar de arm
+* uitstralende pijn vanuit de rug naar het been
 * bepaalde vormen van hoofdpijn en duizeligheid
-* bepaalde vormen van pijn op de borst of in de oksel
+* bepaalde vormen van pijn op de borst of in de oksel (uitsluitend nadat een medische oorzaak is uitgesloten)
 
-Bij het eerste consult bespreekt de manueel therapeut aan de hand van het intakegesprek en uitgebreid onderzoek de klachten door middel van manuele therapie gunstig te beïnvloeden zijn.
+<div class="safety-box" role="note" aria-label="Medische veiligheid en alarmsignalen">
+    <p><strong>Belangrijk (alarmsignalen):</strong> Neem bij acute pijn op de borst, plotselinge hevige hoofdpijn of duizeligheid, toenemend krachtsverlies, gevoelsverlies in benen of schaamstreek, of plotselinge problemen met plassen of ontlasting altijd <strong>eerst</strong> contact op met uw huisarts (of bel 112 bij spoed). Manuele Therapie E.S.® vervangt geen medische diagnose. Tijdens de intake beoordeelt de therapeut of er contra-indicaties zijn.</p>
+</div>
 
-<!-- CTA -->
-<section class="text-gray-700 body-font">
-    <a href="behandeltraject.html">
-        <button class="flex mx-auto text-white bg-pink-500 border-0 py-2 px-8 focus:outline-none hover:bg-gray-600 rounded text-lg">
-            Next: Het behandeltraject
-        </button>
-    </a>
-</section>
+## Het eerste consult
+
+Bij het eerste consult bespreekt de manueel therapeut aan de hand van het intakegesprek en een uitgebreid lichamelijk onderzoek **of** uw klachten met Manuele Therapie E.S.® gunstig te beïnvloeden zijn.
+
+<div class="cta-center">
+    <a href="/behandeltraject.html" class="btn-primary">Volgende: Het behandeltraject</a>
+    <a href="/therapeuten.html" class="btn-secondary">Zoek een therapeut</a>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalTherapy",
+  "@id": "https://pvmt.nl/manueletherapie.html#therapy",
+  "name": "Manuele Therapie E.S.®",
+  "alternateName": ["Eggshell-methode", "Methode Van der Bijl", "Manuele Therapie Utrechtse School"],
+  "description": "Zachte manuele behandelwijze voor klachten van het bewegingsapparaat waarbij gewrichtsketens in het hele lichaam zonder te kraken worden gemobiliseerd.",
+  "url": "https://pvmt.nl/manueletherapie.html",
+  "relevantSpecialty": {
+    "@type": "MedicalSpecialty",
+    "name": "Musculoskeletal"
+  }
+}
+</script>

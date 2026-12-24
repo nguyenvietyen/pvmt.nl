@@ -1,42 +1,34 @@
 ---
 layout: page
-title: Over de PVMT 
+title: Over de PVMT
+seo_title: Over de patiëntenvereniging
+description: Lees over de Patiëntenvereniging Manuele Therapie E.S. (PVMT), vrijwillig bestuur, belangenbehartiging, KvK 38024984 en kosteloos lidmaatschap.
+last_modified_at: "2026-12-24"
 ---
 # Over de PVMT
 
-De Patiëntenvereniging Manuele Therapie E.S. (afgekort de PVMT) behartigt de patiëntenbelangen van manueel therapeuten die werken volgens het eggshell specialisme. Wij zorgen mede voor dat de unieke Manuele Therapie E.S. behandelmethode gesteund blijft door zorgverzekeraars, therapeuten en artsen. Jaarlijks stellen wij vergoedingenoverzichten op, zodat onze leden kunnen bepalen welke zorgverzekeraar het best de behandelingen dekken. 
+De **Patiëntenvereniging Manuele Therapie E.S. (PVMT)** is de onafhankelijke Nederlandse patiëntenvereniging voor mensen die worden behandeld met **Manuele Therapie E.S.®** (de eggshell-methode). Wij zorgen er mede voor dat deze behandelmethode zichtbaar blijft bij zorgverzekeraars, therapeuten en artsen. Jaarlijks stellen wij een onafhankelijk vergoedingenoverzicht op, zodat patiënten en leden kunnen nagaan welke aanvullende zorgverzekeraar de behandelingen het best vergoedt.
 
-<!-- CTA -->
-<section class="text-gray-700 body-font">
-    <a href="vergoedingen.html">
-        <button class="flex mx-auto text-white bg-pink-500 border-0 py-2 px-8 focus:outline-none hover:bg-gray-600 rounded text-lg">
-            Zorgvergoedingen
-        </button>
-    </a>
-</section>
+<div class="cta-group">
+    <a href="/vergoedingen.html" class="btn-secondary">Bekijk zorgvergoedingen 2027</a>
+</div>
 
-## Organisatie
+## Organisatie en onafhankelijkheid
 
-Onze leden zijn veelal (ex-)patienten van Manuele Therapie E.S. die deze unieke behandelvorm steunen en wordt bestuurd door vrijwilligers. Wil je je voor de PVMT inzetten? Laat het ons weten!
+Onze leden zijn veelal (ex-)patiënten van Manuele Therapie E.S.® die deze behandelvorm een warm hart toedragen. De vereniging (rechtsvorm: vereniging, ingeschreven bij de Kamer van Koophandel onder **KvK-nummer 38024984**) wordt volledig bestuurd door vrijwilligers en staat los van de beroepsvereniging van therapeuten (**VMT**).
 
-<!-- CTA -->
-<section class="text-gray-700 body-font">
-    <a href="contact.html">
-        <button class="flex mx-auto text-white bg-pink-500 border-0 py-2 px-8 focus:outline-none hover:bg-gray-600 rounded text-lg">
-            Help mee!
-        </button>
-    </a>
-</section>
+* **Geen behandelpraktijk:** de PVMT geeft geen behandelingen en maakt geen afspraken. Zoek hiervoor direct een praktijk via [Zoek een therapeut](/therapeuten.html).
+* **Klachten over een therapeut:** voor klachten over een gecertificeerde behandelaar kunt u terecht bij het klacht- en tuchtreglement van de [VMT (externe site)](https://manueeltherapeuten.nl/){: rel="noopener"}.
+* **Meehelpen:** wilt u zich als vrijwilliger inzetten voor de PVMT? Laat het ons weten!
 
-## Lid zijn is kostenloos
+<div class="cta-group">
+    <a href="/contact.html" class="btn-secondary">Help mee als vrijwilliger</a>
+</div>
 
-Als lid word je als eerste op de hoogte gebracht van alle nieuwtjes omtrent de Manuele Therapie E.S. behandelmethode. Tevens oefen je als lid direct invloed uit op onze activiteiten. Je kunt makkelijk online in een paar minuten lid worden door contact op te nemen met onze secretaris.
+## Lid zijn is kosteloos
 
-<!-- CTA -->
-<section class="text-gray-700 body-font">
-    <a href="contact.html">
-        <button class="flex mx-auto text-white bg-pink-500 border-0 py-2 px-8 focus:outline-none hover:bg-gray-600 rounded text-lg">
-            Ja! Ik wil lid worden.
-        </button>
-    </a>
-</section>
+Met uw kosteloze lidmaatschap steunt u onze belangenbehartiging rond Manuele Therapie E.S.® en heeft u inspraak in de activiteiten van de vereniging. U wordt eenvoudig kosteloos lid door een e-mail te sturen naar onze secretaris met uw naam en e-mailadres.
+
+<div class="cta-group">
+    <a href="/contact.html" class="btn-primary">Kosteloos lid worden</a>
+</div>

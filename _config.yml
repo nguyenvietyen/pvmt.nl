@@ -1,1 +1,22 @@
-theme: minima
+url: "https://pvmt.nl"
+baseurl: ""
+lang: nl_NL
+title: "PVMT"
+full_title: "Patiëntenvereniging Manuele Therapie E.S."
+description: "Onafhankelijke Nederlandse patiëntenvereniging voor Manuele Therapie E.S.®: behandelinformatie, therapeutenoverzicht en zorgvergoedingen 2027."
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - README.md
+  - LICENSE
+  - .gitignore
+  - .DS_Store

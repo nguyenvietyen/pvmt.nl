@@ -1,0 +1,1770 @@
+# Enkele bron voor Zorgvergoedingen Manuele Therapie E.S.® 2027
+# Laatst bijgewerkt: 2026-12-24
+jaar: 2027
+laatst_bijgewerkt: "2026-12-24"
+pakketten:
+  - verzekeraar: "Aevitae"
+    pakket: "Basis"
+    type: "basis"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Basisverzekering (geen vergoeding)"
+  - verzekeraar: "Aevitae"
+    pakket: "Leef! 1"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Aevitae"
+    pakket: "Leef! 2"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Aevitae"
+    pakket: "Leef! 3"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 250 per jaar"
+  - verzekeraar: "Aevitae"
+    pakket: "Leef! 4"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "Aevitae BLEND"
+    pakket: "Blend Basis Plus"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Aevitae BLEND"
+    pakket: "Blend Intro"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Aevitae BLEND"
+    pakket: "Blend Start"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "Controleer voorwaarden bij verzekeraar"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "Aevitae BLEND"
+    pakket: "Blend Royaal"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 550
+    voorwaarde_behandelaar: "Controleer voorwaarden bij verzekeraar"
+    opmerkingen: "Max. € 550 per jaar"
+  - verzekeraar: "Aevitae BLEND"
+    pakket: "Blend Excellent"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 1200
+    voorwaarde_behandelaar: "Controleer voorwaarden bij verzekeraar"
+    opmerkingen: "Max. € 1.200 per jaar"
+  - verzekeraar: "AON/IAK Zilveren Kruis (collectief)"
+    pakket: "Basis Vitaal"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "AON/IAK Zilveren Kruis (collectief)"
+    pakket: "Vitaal 1"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "AON/IAK Zilveren Kruis (collectief)"
+    pakket: "Vitaal 2"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 250 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "AON/IAK Zilveren Kruis (collectief)"
+    pakket: "Vitaal 3"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 500 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "AON/IAK Zilveren Kruis (collectief)"
+    pakket: "Vitaal Premium"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 750
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 750 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "AON/IAK Zilveren Kruis (collectief)"
+    pakket: "Vitaal Senior"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 800
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 800 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "ASR"
+    pakket: "ZorgInstap"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "ASR"
+    pakket: "ZorgBasis"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "ASR"
+    pakket: "ZorgBewust"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "ASR"
+    pakket: "ZorgGoed"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "ASR"
+    pakket: "ZorgBeter"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "ASR"
+    pakket: "ZorgBest"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "ASR Aanvullend"
+    pakket: "Start"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 45
+    jaarmax_eur: 100
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 100 per jaar"
+  - verzekeraar: "ASR Aanvullend"
+    pakket: "Extra"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 45
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 250 per jaar"
+  - verzekeraar: "ASR Aanvullend"
+    pakket: "Uitgebreid"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 45
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "ASR Aanvullend"
+    pakket: "Optimaal"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 45
+    jaarmax_eur: 1000
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 1.000 per jaar"
+  - verzekeraar: "AZVZ"
+    pakket: "AV-AZVZ-comfort"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor Manuele Therapie E.S.®"
+  - verzekeraar: "AZVZ"
+    pakket: "AV-AZVZ-comfort extra"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor Manuele Therapie E.S.®"
+  - verzekeraar: "CZ"
+    pakket: "Start"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "CZ"
+    pakket: "Jongeren"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Erkend behandelaar (controleer VMT-eis in polis)"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "CZ"
+    pakket: "Gezinnen"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "Erkend behandelaar (controleer VMT-eis in polis)"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "CZ"
+    pakket: "50+"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "Erkend behandelaar (controleer VMT-eis in polis)"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "CZ"
+    pakket: "Basis"
+    type: "basis"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Basisverzekering (geen vergoeding)"
+  - verzekeraar: "CZ"
+    pakket: "Plus"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "Erkend behandelaar (controleer VMT-eis in polis)"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "CZ"
+    pakket: "Top"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 550
+    voorwaarde_behandelaar: "Erkend behandelaar (controleer VMT-eis in polis)"
+    opmerkingen: "Max. € 550 per jaar"
+  - verzekeraar: "CZ"
+    pakket: "Excellent"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 50
+    jaarmax_eur: 750
+    voorwaarde_behandelaar: "Erkend behandelaar (controleer VMT-eis in polis)"
+    opmerkingen: "Max. € 750 per jaar"
+  - verzekeraar: "CZ"
+    pakket: "Supertop"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 50
+    jaarmax_eur: 750
+    voorwaarde_behandelaar: "Erkend behandelaar (controleer VMT-eis in polis)"
+    opmerkingen: "Max. € 750 per jaar"
+  - verzekeraar: "CZ"
+    pakket: "Ideaal"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "CZdirect"
+    pakket: "Wereld"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "CZdirect"
+    pakket: "Fysio 3"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "CZdirect"
+    pakket: "Fysio 3+"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "CZdirect"
+    pakket: "Fysio 6"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "CZdirect"
+    pakket: "Fysio 6+"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "CZdirect"
+    pakket: "Fysio 9+"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "CZdirect"
+    pakket: "Fysio 12+"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "Erkend behandelaar (controleer VMT-eis in polis)"
+    opmerkingen: "Max. € 250 per jaar"
+  - verzekeraar: "CZdirect"
+    pakket: "Start"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "CZdirect"
+    pakket: "Goed"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "CZdirect"
+    pakket: "Slim"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "De christelijke zorgverzekeraar (voorheen Pro Life)"
+    pakket: "Smallpolis"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding"
+  - verzekeraar: "De christelijke zorgverzekeraar (voorheen Pro Life)"
+    pakket: "Mediumpolis"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 320
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "€ 320 per jaar voor gezamenlijke kosten alternatieve geneeswijzen en homeopathische geneesmiddelen"
+  - verzekeraar: "De christelijke zorgverzekeraar (voorheen Pro Life)"
+    pakket: "Largepolis"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 440
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "€ 440 per jaar voor gezamenlijke kosten alternatieve geneeswijzen en homeopathische geneesmiddelen"
+  - verzekeraar: "De christelijke zorgverzekeraar (voorheen Pro Life)"
+    pakket: "Extra-Largepolis"
+    type: "aanvullend"
+    status: "gesloten"
+    vergoeding_eur: 40
+    jaarmax_eur: 600
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "€ 600 per jaar voor gezamenlijke kosten alternatieve geneeswijzen en homeopathische geneesmiddelen (gesloten voor nieuwe aanmeldingen sinds 1 jan 2025; bestaand pakket blijft geldig)"
+  - verzekeraar: "De Friesland Zorgverzekeraar"
+    pakket: "AV Instap"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "De Friesland Zorgverzekeraar"
+    pakket: "AV Budget"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "De Friesland Zorgverzekeraar"
+    pakket: "AV Standaard"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "De Friesland Zorgverzekeraar"
+    pakket: "AV Extra"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 400
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 400 per jaar"
+  - verzekeraar: "De Friesland Zorgverzekeraar"
+    pakket: "AV Optimaal"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 600
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 600 per jaar"
+  - verzekeraar: "De Friesland Zorgverzekeraar"
+    pakket: "AV Frieso Compleet"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "DSW"
+    pakket: "AV Standaard"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "DSW"
+    pakket: "AV Top"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 35
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "DSW"
+    pakket: "AV Student"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "DSW"
+    pakket: "AV Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 250 per jaar"
+  - verzekeraar: "FBTO"
+    pakket: "Module alternatieve geneeswijzen"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor alternatieve geneeswijzen (module vervallen per 1 jan 2025)"
+  - verzekeraar: "Gemeente optimaal (Zilveren Kruis)"
+    pakket: "Optimaal Aanvullend 1 ster"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Gemeente optimaal (Zilveren Kruis)"
+    pakket: "Optimaal Aanvullend 2 ster"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "VMT E.S.®-lid met persoonlijke AGB-code"
+    opmerkingen: "Max. € 350 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "Gemeente optimaal (Zilveren Kruis)"
+    pakket: "Optimaal Aanvullend 3 ster"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "VMT E.S.®-lid met persoonlijke AGB-code"
+    opmerkingen: "Max. € 500 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "Ik kies Zelf (a.s.r.)"
+    pakket: "ZorgInstap"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Ik kies Zelf (a.s.r.)"
+    pakket: "ZorgBasis"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Ik kies Zelf (a.s.r.)"
+    pakket: "ZorgBewust"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Ik kies Zelf (a.s.r.)"
+    pakket: "ZorgGoed"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Ik kies Zelf (a.s.r.)"
+    pakket: "ZorgBeter"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Ik kies Zelf (a.s.r.)"
+    pakket: "ZorgBest"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "In Twente"
+    pakket: "AV Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 250 per jaar"
+  - verzekeraar: "In Twente"
+    pakket: "AV Standaard"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "In Twente"
+    pakket: "AV Top"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 35
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "In Twente"
+    pakket: "AV Student"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "Interpolis ZorgActief"
+    pakket: "ZonderMeer"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Interpolis ZorgActief"
+    pakket: "MeerZeker"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Interpolis ZorgActief"
+    pakket: "ZonderZorgen"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 550
+    voorwaarde_behandelaar: "VMT E.S.®-lid"
+    opmerkingen: "Max. € 550 per jaar"
+  - verzekeraar: "IZA Zorgverzekeraar"
+    pakket: "IZA Extra Zorg 1"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "IZA Zorgverzekeraar"
+    pakket: "IZA Extra Zorg 2"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Erkende alternatieve zorgaanbieder"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "IZA Zorgverzekeraar"
+    pakket: "IZA Extra Zorg 3"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 650
+    voorwaarde_behandelaar: "Erkende alternatieve zorgaanbieder"
+    opmerkingen: "Max. € 650 per jaar"
+  - verzekeraar: "IZA Zorgverzekeraar"
+    pakket: "IZA Classic Comfort"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 600
+    voorwaarde_behandelaar: "Erkende alternatieve zorgaanbieder"
+    opmerkingen: "Max. € 600 per jaar"
+  - verzekeraar: "IZZ Zorgverzekeraar (door CZ)"
+    pakket: "Start"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "IZZ Zorgverzekeraar (door CZ)"
+    pakket: "Basis"
+    type: "basis"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Basisverzekering (geen vergoeding)"
+  - verzekeraar: "IZZ Zorgverzekeraar (door CZ)"
+    pakket: "Plus"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "Erkend Manueel Therapeut E.S.® (controleer VMT-eis)"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "IZZ Zorgverzekeraar (door CZ)"
+    pakket: "Top"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 550
+    voorwaarde_behandelaar: "Erkend Manueel Therapeut E.S.® (controleer VMT-eis)"
+    opmerkingen: "Max. € 550 per jaar"
+  - verzekeraar: "IZZ Zorgverzekeraar (door CZ)"
+    pakket: "Jongeren"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Erkend Manueel Therapeut E.S.® (controleer VMT-eis)"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "IZZ Zorgverzekeraar (door CZ)"
+    pakket: "Gezinnen"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "Erkend Manueel Therapeut E.S.® (controleer VMT-eis)"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "IZZ Zorgverzekeraar (door CZ)"
+    pakket: "50+"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "Erkend Manueel Therapeut E.S.® (controleer VMT-eis)"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "IZZ Zorgverzekeraar (door VGZ)"
+    pakket: "Fit"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "IZZ Zorgverzekeraar (door VGZ)"
+    pakket: "Zorg voor de Zorg Instap"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "IZZ Zorgverzekeraar (door VGZ)"
+    pakket: "Gezond"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "IZZ Zorgverzekeraar (door VGZ)"
+    pakket: "IZZ Bijzonder Bewust"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 150
+    voorwaarde_behandelaar: "Erkend Manueel Therapeut E.S.® (controleer VMT-eis)"
+    opmerkingen: "Max. € 150 per jaar"
+  - verzekeraar: "IZZ Zorgverzekeraar (door VGZ)"
+    pakket: "Zorg voor de Zorg"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "IZZ Zorgverzekeraar (door VGZ)"
+    pakket: "Zorg voor de Zorg + Extra 1"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Erkend Manueel Therapeut E.S.® (controleer VMT-eis)"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "IZZ Zorgverzekeraar (door VGZ)"
+    pakket: "Zorg voor de Zorg + Extra 2"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Erkend Manueel Therapeut E.S.® (controleer VMT-eis)"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "IZZ Zorgverzekeraar (door VGZ)"
+    pakket: "Zorg voor de Zorg + Extra 3"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 800
+    voorwaarde_behandelaar: "Erkend Manueel Therapeut E.S.® (controleer VMT-eis)"
+    opmerkingen: "Max. € 800 per jaar"
+  - verzekeraar: "Just"
+    pakket: "Live"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Just"
+    pakket: "GO"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Just"
+    pakket: "Move"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Just"
+    pakket: "Feel"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "Menzis"
+    pakket: "ExtraVerzorgd 1"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Menzis"
+    pakket: "ExtraVerzorgd 2"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid met geldige AGB-code (controleer code bij Menzis)"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "Menzis"
+    pakket: "ExtraVerzorgd 3"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid met geldige AGB-code (controleer code bij Menzis)"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "Menzis"
+    pakket: "Basis Voordelig of Vrij"
+    type: "basis"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Basisverzekering (geen vergoeding)"
+  - verzekeraar: "Menzis"
+    pakket: "Extra Aanvullend"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Menzis"
+    pakket: "Aanvullend"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Menzis"
+    pakket: "Basis"
+    type: "basis"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Basisverzekering (geen vergoeding)"
+  - verzekeraar: "Menzis"
+    pakket: "Jongeren Verzorgd"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid met geldige AGB-code (controleer code bij Menzis)"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "Nationale-Nederlanden"
+    pakket: "Instap"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Nationale-Nederlanden"
+    pakket: "Start"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Nationale-Nederlanden"
+    pakket: "Extra"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 50
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 250 per jaar"
+  - verzekeraar: "Nationale-Nederlanden"
+    pakket: "Compleet"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 50
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "Nationale-Nederlanden"
+    pakket: "Jij & Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Nationale-Nederlanden"
+    pakket: "Jij & Gemak"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 250 per jaar"
+  - verzekeraar: "Nationale-Nederlanden"
+    pakket: "Jij & Vitaal"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 50
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "Nationale-Nederlanden"
+    pakket: "Comfort"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 50
+    jaarmax_eur: 1000
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 1.000 per jaar"
+  - verzekeraar: "Nationale-Nederlanden"
+    pakket: "Top"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 50
+    jaarmax_eur: 1500
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 1.500 per jaar"
+  - verzekeraar: "OHRA"
+    pakket: "Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "OHRA"
+    pakket: "Sterk"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "OHRA"
+    pakket: "Aanvullend"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "OHRA"
+    pakket: "Extra Aanvullend"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "OHRA"
+    pakket: "Uitgebreid"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "OHRA"
+    pakket: "Compleet"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 45
+    jaarmax_eur: 1500
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 1.500 per jaar"
+  - verzekeraar: "OHRA"
+    pakket: "Zelfverzekerd Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 45
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 250 per jaar"
+  - verzekeraar: "OHRA"
+    pakket: "Extra Uitgebreid"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 45
+    jaarmax_eur: 1000
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 1.000 per jaar"
+  - verzekeraar: "OHRA"
+    pakket: "Uitgebreid Vitaal"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 45
+    jaarmax_eur: 1000
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 1.000 per jaar"
+  - verzekeraar: "ONVZ"
+    pakket: "Vrije Keuze Startfit"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 100
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 100 per jaar"
+  - verzekeraar: "ONVZ"
+    pakket: "Vrije Keuze Benfit"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "ONVZ"
+    pakket: "Vrije Keuze Optifit"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 50
+    jaarmax_eur: 550
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 550 per jaar"
+  - verzekeraar: "ONVZ"
+    pakket: "Vrije Keuze Topfit"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 65
+    jaarmax_eur: 1000
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 1.000 per jaar"
+  - verzekeraar: "ONVZ"
+    pakket: "Vrije Keuze Superfit"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 75
+    jaarmax_eur: 1500
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 1.500 per jaar"
+  - verzekeraar: "ONVZ"
+    pakket: "Bewuste Keuze Start"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "ONVZ"
+    pakket: "Bewuste Keuze Extra"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "ONVZ"
+    pakket: "Bewuste Keuze Alternatief"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 100
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 100 per jaar"
+  - verzekeraar: "PZP (Collectief Politie)"
+    pakket: "Start"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "PZP (Collectief Politie)"
+    pakket: "Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "PZP (Collectief Politie)"
+    pakket: "Jongeren-PZP"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "PZP (Collectief Politie)"
+    pakket: "Basis"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Aanvullend pakket (niet de basisverzekering); max. € 250 per jaar"
+  - verzekeraar: "PZP (Collectief Politie)"
+    pakket: "Plus"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "PZP (Collectief Politie)"
+    pakket: "Top Collectief"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 550
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 550 per jaar"
+  - verzekeraar: "Salland Zorg"
+    pakket: "Start"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Salland Zorg"
+    pakket: "Extra"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Salland Zorg"
+    pakket: "Plus"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 50
+    jaarmax_eur: 350
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 350 per jaar"
+  - verzekeraar: "Salland Zorg"
+    pakket: "Top"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 50
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "Stad Holland Zorgverzekeraar"
+    pakket: "AV Standaard"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "Stad Holland Zorgverzekeraar"
+    pakket: "AV Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 250 per jaar"
+  - verzekeraar: "Stad Holland Zorgverzekeraar"
+    pakket: "AV Jongeren"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 30
+    jaarmax_eur: 400
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 400 per jaar"
+  - verzekeraar: "Stad Holland Zorgverzekeraar"
+    pakket: "AV Uitgebreid"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 35
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "Stad Holland Zorgverzekeraar"
+    pakket: "AV Extra Uitgebreid"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "Gecertificeerd VMT E.S.®-lid"
+    opmerkingen: "Max. € 450 per jaar"
+  - verzekeraar: "UMC Zorgverzekeraar"
+    pakket: "UMC Extra Zorg Basis"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "UMC Zorgverzekeraar"
+    pakket: "UMC Extra Zorg Instap"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "UMC Zorgverzekeraar"
+    pakket: "UMC Extra Zorg 1"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "UMC Zorgverzekeraar"
+    pakket: "UMC Extra Zorg 2"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "UMC Zorgverzekeraar"
+    pakket: "UMC Extra Zorg 3"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "VMT-lid"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "Univé"
+    pakket: "Buitenland"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Univé"
+    pakket: "Buitenland + Fysio 3"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Univé"
+    pakket: "Buitenland + Fysio 6"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Univé"
+    pakket: "Gemeentepakket Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "Univé"
+    pakket: "Gemeentepakket Compleet"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "Univé"
+    pakket: "Goed"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Univé"
+    pakket: "Beter"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "Univé"
+    pakket: "Best"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "Univé"
+    pakket: "Collectief Goed"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "Univé"
+    pakket: "Collectief Beter"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "Univé"
+    pakket: "Collectief Best"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "Univé ZEKUR"
+    pakket: "Extra ZEKUR"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 250 per jaar voor alle alternatieve therapieën samen"
+  - verzekeraar: "VGZ"
+    pakket: "Primair"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "VGZ"
+    pakket: "Royal"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "VGZ"
+    pakket: "Optimaal"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Controleer voorwaarden bij verzekeraar"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "Excellent"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 650
+    voorwaarde_behandelaar: "Controleer voorwaarden bij verzekeraar"
+    opmerkingen: "Max. € 650 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "Gemeentepakket Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "Gemeentepakket Compleet"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "Zuid-Limburgpakket Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "Den Haagpakket Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "Zuid-Limburgpakket Compleet"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "Den Haagpakket Compleet"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "Rotterdampakket Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "Rotterdampakket Compleet"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "JongPakket"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "VGZ"
+    pakket: "GezinPakket"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Registratie bij erkende koepelorganisatie"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "VGZ Aanvullend"
+    pakket: "Instap"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "VGZ Aanvullend"
+    pakket: "Goed"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "VGZ Aanvullend"
+    pakket: "Beter"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Registratie bij erkende koepelorganisatie"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "VGZ Aanvullend"
+    pakket: "Best"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Registratie bij erkende koepelorganisatie"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "VGZ Alles in 1"
+    pakket: "Jong pakket"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 200
+    voorwaarde_behandelaar: "Registratie bij erkende koepelorganisatie"
+    opmerkingen: "Max. € 200 per jaar"
+  - verzekeraar: "VGZ Alles in 1"
+    pakket: "Gezin pakket"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Registratie bij erkende koepelorganisatie"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "VGZ Werkt"
+    pakket: "Basis"
+    type: "basis"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Basisverzekering (geen vergoeding)"
+  - verzekeraar: "VGZ Werkt"
+    pakket: "Instap"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "VGZ Werkt"
+    pakket: "Goed"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "VGZ Werkt"
+    pakket: "Beter"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Registratie bij erkende koepelorganisatie"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "VGZ Werkt"
+    pakket: "Best"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Registratie bij erkende koepelorganisatie"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "VGZ Zorgt"
+    pakket: "Instap"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: ""
+  - verzekeraar: "VGZ Zorgt"
+    pakket: "Beter"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Registratie bij erkende koepelorganisatie"
+    opmerkingen: "Max. € 300 per jaar"
+  - verzekeraar: "VGZ Zorgt"
+    pakket: "Best"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Registratie bij erkende koepelorganisatie"
+    opmerkingen: "Max. € 500 per jaar"
+  - verzekeraar: "ZieZo (Zilveren Kruis)"
+    pakket: "Aanvullend 1"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding alternatieve geneeswijzen"
+  - verzekeraar: "ZieZo (Zilveren Kruis)"
+    pakket: "Aanvullend 2"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "VMT E.S.®-lid"
+    opmerkingen: "Max. € 250 per jaar"
+  - verzekeraar: "Zilveren Kruis Achmea"
+    pakket: "Basis en Basis Plus Module"
+    type: "basis"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Basisverzekering (geen vergoeding)"
+  - verzekeraar: "Zilveren Kruis Achmea"
+    pakket: "Aanvullend 1 ster"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Mogelijk wel vergoeding via collectieve polis"
+  - verzekeraar: "Zilveren Kruis Achmea"
+    pakket: "Aanvullend 2 sterren"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 250
+    voorwaarde_behandelaar: "VMT E.S.®-lid met persoonlijke AGB-code"
+    opmerkingen: "Max. € 250 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "Zilveren Kruis Achmea"
+    pakket: "Aanvullend 3 sterren"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 450
+    voorwaarde_behandelaar: "VMT E.S.®-lid met persoonlijke AGB-code"
+    opmerkingen: "Max. € 450 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "Zilveren Kruis Achmea"
+    pakket: "Aanvullend 4 sterren"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 650
+    voorwaarde_behandelaar: "VMT E.S.®-lid met persoonlijke AGB-code"
+    opmerkingen: "Max. € 650 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "Zorg & Zekerheid"
+    pakket: "AV Basis"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor Manuele Therapie E.S.®"
+  - verzekeraar: "Zorg & Zekerheid"
+    pakket: "AV Sure"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor Manuele Therapie E.S.®"
+  - verzekeraar: "Zorg & Zekerheid"
+    pakket: "AV Standaard"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor Manuele Therapie E.S.®"
+  - verzekeraar: "Zorg & Zekerheid"
+    pakket: "AV GeZZin Compact"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor Manuele Therapie E.S.®"
+  - verzekeraar: "Zorg & Zekerheid"
+    pakket: "AV GeZZin"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor Manuele Therapie E.S.®"
+  - verzekeraar: "Zorg & Zekerheid"
+    pakket: "AV Top"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor Manuele Therapie E.S.®"
+  - verzekeraar: "Zorg & Zekerheid"
+    pakket: "AV Plus"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor Manuele Therapie E.S.®"
+  - verzekeraar: "Zorg & Zekerheid"
+    pakket: "AV Totaal"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 0
+    jaarmax_eur: null
+    voorwaarde_behandelaar: "n.v.t."
+    opmerkingen: "Geen vergoeding voor Manuele Therapie E.S.®"
+  - verzekeraar: "Zorgzaam (VGZ)"
+    pakket: "Ster 1"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 100
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 100 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "Zorgzaam (VGZ)"
+    pakket: "Ster 2"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 300
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 300 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "Zorgzaam (VGZ)"
+    pakket: "Ster 3"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 25
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 500 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "Zorgzaam (VGZ)"
+    pakket: "Ster 4"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 500
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 500 per jaar onder alternatieve geneeswijzen"
+  - verzekeraar: "Zorgzaam (VGZ)"
+    pakket: "Ster 5"
+    type: "aanvullend"
+    status: "actief"
+    vergoeding_eur: 40
+    jaarmax_eur: 650
+    voorwaarde_behandelaar: "Aangewezen zorgaanbieder"
+    opmerkingen: "Max. € 650 per jaar onder alternatieve geneeswijzen"
+vervallen_en_fusies:
+  - verzekeraar: "Anderzorg"
+    pakket: "Extra / Flex"
+    status: "fusie"
+    toelichting: "Anderzorg fuseert per 1 januari 2027 met Menzis (overstapmogelijkheid t/m 31 maart 2027). Zie Menzis."
+  - verzekeraar: "OpGroen (voorheen AON/IAK)"
+    pakket: "Alle pakketten"
+    status: "fusie"
+    toelichting: "OpGroen (voorheen AON/IAK) werkt samen met CZ. Zie CZ."
+  - verzekeraar: "AON/IAK Zilveren Kruis (collectief)"
+    pakket: "Jongeren"
+    status: "vervallen"
+    toelichting: "Pakket is vervallen."
+  - verzekeraar: "CZdirect"
+    pakket: "Fysio 4"
+    status: "vervallen"
+    toelichting: "Pakket bestaat niet meer."
+  - verzekeraar: "CZdirect"
+    pakket: "Fysio 9"
+    status: "vervallen"
+    toelichting: "Pakket bestaat niet meer."
+  - verzekeraar: "DVZ Achmea"
+    pakket: "Smallpolis / Medium / Large / Extra large"
+    status: "fusie"
+    toelichting: "DVZ is per 1 januari 2013 opgegaan in Pro Life (nu De christelijke zorgverzekeraar). Zie De christelijke zorgverzekeraar."
+  - verzekeraar: "HEMA"
+    pakket: "Alle aanvullende pakketten"
+    status: "fusie"
+    toelichting: "Sinds 1 januari 2025 ondergebracht bij Menzis. Zie Menzis."
+  - verzekeraar: "Leefkracht collectief"
+    pakket: "Collectieve pakketten"
+    status: "fusie"
+    toelichting: "Collectief via Menzis: zelfde vergoedingen als Menzis. Zie Menzis."
+  - verzekeraar: "VvAA"
+    pakket: "Alle pakketten"
+    status: "fusie"
+    toelichting: "VvAA stopt per 1 januari 2027 als losse polis en gaat over in het VvAA Ledencollectief via ONVZ (automatische voortzetting) en a.s.r. Zie ONVZ en ASR."

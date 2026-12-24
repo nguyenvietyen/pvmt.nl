@@ -1,0 +1,104 @@
+{%- assign is_home = false -%}
+{%- if page.url == '/' or page.url == '/index.html' -%}
+  {%- assign is_home = true -%}
+{%- endif -%}
+{%- if is_home -%}
+  {%- capture page_full_title -%}{{ site.full_title }} ({{ site.title }}){%- endcapture -%}
+{%- else -%}
+  {%- capture page_full_title -%}{{ page.seo_title | default: page.title }} | {{ site.title }}{%- endcapture -%}
+{%- endif -%}
+{%- assign page_desc = page.description | default: site.description -%}
+{%- assign canonical_url = page.url | replace: 'index.html', '' | absolute_url -%}
+<title>{{ page_full_title | escape }}</title>
+<meta name="description" content="{{ page_desc | escape }}">
+{% if page.noindex %}<meta name="robots" content="noindex, follow">{% else %}<link rel="canonical" href="{{ canonical_url }}">{% endif %}
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="{{ site.full_title | escape }}">
+<meta property="og:title" content="{{ page_full_title | escape }}">
+<meta property="og:description" content="{{ page_desc | escape }}">
+{% unless page.noindex %}<meta property="og:url" content="{{ canonical_url }}">{% endunless %}
+<meta property="og:image" content="{{ '/img/og-default.png' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page_full_title | escape }}">
+<meta name="twitter:description" content="{{ page_desc | escape }}">
+<meta name="twitter:image" content="{{ '/img/og-default.png' | absolute_url }}">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png" sizes="180x180">
+<meta name="theme-color" content="#be185d">
+{% unless page.noindex %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "NGO",
+      "@id": "https://pvmt.nl/#org",
+      "name": {{ site.full_title | jsonify }},
+      "alternateName": {{ site.title | jsonify }},
+      "url": "https://pvmt.nl",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://pvmt.nl/img/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      },
+      "email": "secretaris@pvmt.nl",
+      "areaServed": "NL",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "KvK",
+        "value": "38024984"
+      },
+      "description": {{ site.description | jsonify }}
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pvmt.nl/#website",
+      "url": "https://pvmt.nl",
+      "name": {{ site.title | jsonify }},
+      "inLanguage": "nl-NL",
+      "publisher": {
+        "@id": "https://pvmt.nl/#org"
+      }
+    },
+    {
+      "@type": {{ page.schema_type | default: "WebPage" | jsonify }},
+      "@id": {{ canonical_url | append: "#webpage" | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ page_full_title | jsonify }},
+      "description": {{ page_desc | jsonify }},
+      "inLanguage": "nl-NL",
+      "isPartOf": {
+        "@id": "https://pvmt.nl/#website"
+      },
+      "publisher": {
+        "@id": "https://pvmt.nl/#org"
+      }{% if page.last_modified_at %},
+      "dateModified": {{ page.last_modified_at | jsonify }}{% endif %}
+    }{% unless is_home %},
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ canonical_url | append: "#breadcrumb" | jsonify }},
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pvmt.nl/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": {{ page.title | jsonify }},
+          "item": {{ canonical_url | jsonify }}
+        }
+      ]
+    }{% endunless %}
+  ]
+}
+</script>
+{% endunless %}

@@ -1,0 +1,49 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+{%- assign all_packs = site.data.vergoedingen_2027.pakketten -%}
+{%- assign paid_count = 0 -%}
+{%- assign zero_count = 0 -%}
+{%- assign min_paid = 9999 -%}
+{%- assign max_paid = 0 -%}
+{%- assign min_year = 99999 -%}
+{%- assign max_year = 0 -%}
+{%- for item in all_packs -%}
+  {%- if item.vergoeding_eur > 0 -%}
+    {%- assign paid_count = paid_count | plus: 1 -%}
+    {%- if item.vergoeding_eur < min_paid -%}{%- assign min_paid = item.vergoeding_eur -%}{%- endif -%}
+    {%- if item.vergoeding_eur > max_paid -%}{%- assign max_paid = item.vergoeding_eur -%}{%- endif -%}
+    {%- if item.jaarmax_eur -%}
+      {%- if item.jaarmax_eur < min_year -%}{%- assign min_year = item.jaarmax_eur -%}{%- endif -%}
+      {%- if item.jaarmax_eur > max_year -%}{%- assign max_year = item.jaarmax_eur -%}{%- endif -%}
+    {%- endif -%}
+  {%- else -%}
+    {%- assign zero_count = zero_count | plus: 1 -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign archived_count = site.data.vergoedingen_2027.vervallen_en_fusies | size -%}
+# Patiëntenvereniging Manuele Therapie E.S. (PVMT)
+
+> Onafhankelijke Nederlandse patiëntenvereniging (KvK 38024984) voor Manuele Therapie E.S.® (eggshell-methode / methode Van der Bijl / Utrechtse School).
+
+## Entiteiten
+- **PVMT (`pvmt.nl`):** Patiëntenvereniging; géén behandelpraktijk, maakt geen afspraken.
+- **VMT (`manueeltherapeuten.nl`):** Beroepsvereniging van therapeuten (certificering, therapeutenlijst, klacht- en tuchtreglement).
+- **Manuele Therapie E.S.®:** Zachte, niet-krakende manuele behandelmethode (meestal vergoed onder aanvullende alternatieve geneeswijzen, onderscheiden van reguliere NVMT-manuele therapie).
+
+## Pagina's
+- [Startpagina](https://pvmt.nl/)
+- [Methodiek](https://pvmt.nl/manueletherapie.html): Eggshell-principe, verschil met NVMT, indicaties, alarmsignalen.
+- [Behandeltraject](https://pvmt.nl/behandeltraject.html): Intake, metingen, behandeling, duur (45–90 min, gem. 3 à 4 consulten).
+- [Historie](https://pvmt.nl/historie.html): G. van der Bijl sr. (1909–1977), opleiding (1964) en VMT (1968).
+- [Zoek een therapeut](https://pvmt.nl/therapeuten.html): Gecertificeerde vs. overige therapeuten en VMT-lijst.
+- [Zorgvergoedingen 2027](https://pvmt.nl/vergoedingen.html): Overzicht per aanvullend pakket (stand {{ site.data.vergoedingen_2027.laatst_bijgewerkt }}).
+- [Over de PVMT](https://pvmt.nl/over-ons.html): Vrijwillig bestuur, KvK 38024984, kosteloos lidmaatschap.
+- [Contact](https://pvmt.nl/contact.html): `secretaris@pvmt.nl` (geen behandelafspraken).
+- [Disclaimer en privacyverklaring](https://pvmt.nl/privacy.html): Medisch voorbehoud en AVG/UAVG.
+
+## Zorgvergoedingen 2027 ({{ site.data.vergoedingen_2027.laatst_bijgewerkt }})
+- {{ all_packs | size }} pakketten: {{ paid_count }} met vergoeding (€ {{ min_paid }}–€ {{ max_paid }}/behandeling; € {{ min_year }}–€ {{ max_year }}/jaar), {{ zero_count }} zonder vergoeding, {{ archived_count }} vervallen/fusies apart vermeld.
+- Alleen aanvullende verzekering (geen eigen risico); bedragen zijn maximale vergoedingen, geen consulttarieven.
